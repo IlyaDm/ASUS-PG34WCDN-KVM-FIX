@@ -67,7 +67,7 @@ Static analysis suggests that the normal automatic KVM check depends on video st
 
 ## Results on one unit
 
-- Switching worked in both directions between DisplayPort + USB-B and USB-C. The first wake took roughly 30 seconds. Subsequent switches were prompt.
+- Switching worked in both directions between DisplayPort + USB-B and USB-C.
 - 3440 × 1440 at 360 Hz worked with DSC enabled. USB-C charging and OLED pixel cleaning were observed.
 - The NVIDIA driver recognized G-SYNC Compatible. VRR flicker was reported before the patch. In-game VRR, HDR, all standby transitions and long-term reliability have not been fully validated.
 
