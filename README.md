@@ -8,7 +8,7 @@ Unofficial experimental firmware for the **ROG Swift OLED PG34WCDN**, based on *
 
 With stock MCM102, selecting a source showing "No Signal" left USB peripherals connected to the previous computer. Waking the selected display from the laptop's built-in keyboard caused USB to switch. Manual KVM selection also worked without video.
 
-The test used two running computers with display output turned off by inactivity. Waking a computer from system sleep or hibernation was not tested.
+The test used two running computers with display output turned off by inactivity.
 
 | Monitor setting | Tested value |
 | --- | --- |
