@@ -37,7 +37,13 @@ These steps follow the USB procedure in `USBFlashDriveUpdate/USB Update SOP 2025
 3. **Copy [PG34WCDN.bin](https://github.com/IlyaDm/ASUS-PG34WCDN-KVM-FIX/raw/refs/heads/main/PG34WCDN.bin) to the root of the drive.** For example, use `E:\PG34WCDN.bin` if Windows assigns the drive letter E. Check for duplicate extensions or suffixes such as `(1)`.
 4. **Verify the file on the drive.** In PowerShell, run `Get-FileHash E:\PG34WCDN.bin -Algorithm SHA256` with your drive letter. Compare the result with **Patched SHA256** in [firmware_changes.txt](firmware_changes.txt). Stop if it differs.
 5. **Connect the drive to the monitor.** Safely eject it from the computer. With the monitor on, plug it directly into the rear USB-A port closest to the power connector, shown on page 2 of the ASUS USB guide.
+
+   ![ASUS USB update guide, page 2. The red outline marks the USB-A port beside the power connector.](docs/images/asus-usb-port.png)
+
 6. **Start the update.** Press the center Menu joystick straight in and hold it for **5 seconds**. Release it when the USB update progress window appears.
+
+   ![ASUS USB update guide, page 3. Press and hold the center Menu joystick marked 2 for five seconds.](docs/images/asus-menu-button.png)
+
 7. **Wait for the automatic restart.** ASUS estimates about **2 minutes**. **Do not disconnect power, turn off the monitor or remove the drive during the update.** Wait for the success message and automatic restart before removing the drive.
 8. **Check Auto KVM.** Confirm the [settings above](#problem-and-setup). Let one computer turn off its display while it stays running. Select that input and use the shared keyboard or mouse to wake the display. Repeat in the other direction.
 
