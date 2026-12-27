@@ -1,4 +1,4 @@
-"""PG34WCDN MCM102 lab build B. Offline only. Does not flash or sign images."""
+"""Apply the PG34WCDN MCM102 Auto KVM fix. Offline only. Does not flash or sign images."""
 from hashlib import sha256
 from pathlib import Path
 import sys
@@ -33,17 +33,17 @@ def build(source):
     buf[-1]=crc8(buf)
     diff=[i for i,(a,b) in enumerate(zip(raw,buf)) if a!=b]
     require(diff==list(range(pos,pos+10))+[len(raw)-1],'Unexpected byte changes')
-    target=Path('PG34WCDN_MCM102_KVM_B_LAB_ONLY.bin')
+    target=Path('PG34WCDN.bin')
     with target.open('xb') as f:
         f.write(buf)
     require(target.read_bytes()==buf and source.read_bytes()==raw,'File verification failed')
     print('Original SHA256',sha256(raw).hexdigest())
-    print('Lab B SHA256',sha256(buf).hexdigest())
+    print('Patched SHA256',sha256(buf).hexdigest())
     print('Offset   old new')
     for i in diff:
         print(f'{i:08X}  {raw[i]:02X}  {buf[i]:02X}')
 
 if __name__=='__main__':
-    require(len(sys.argv)==2,'Usage: python build_lab.py original.bin')
+    require(len(sys.argv)==2,'Usage: python patch_firmware.py original.bin')
     require(crc8(b'123456789')==0xf4,'CRC self test failed')
     build(Path(sys.argv[1]))
