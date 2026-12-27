@@ -70,5 +70,3 @@ Static analysis suggests that the normal automatic KVM check depends on video st
 - Switching worked in both directions between DisplayPort + USB-B and USB-C.
 - 3440 × 1440 at 360 Hz worked with DSC enabled. USB-C charging and OLED pixel cleaning were observed.
 - The NVIDIA driver recognized G-SYNC Compatible.
-
-When testing, use a harmless text editor on both hosts to check which computer receives input before typing anything sensitive.
